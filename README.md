@@ -17,13 +17,14 @@
 
 ---
 
-## Resume / 个人简历
+## Resume
 
-- [中文简历 PDF](resume/Han_Juncheng_Resume.pdf)
-- **教育：** 河海大学人工智能与自动化学院，自动化本科，2024.09 至预计 2028.06。
-- **方向：** 机器人。
-- **当前经历：** 河海大学智泽实验室领队、RoboCon战队机械队长。
-- **竞赛：** 人工智能精英算法大赛国二、嵌入式竞赛国二、物联网杯省二、MCM/ICM H 奖、服务外包大赛国三，均担任项目队长。
+[中文简历 PDF](resume/Han_Juncheng_Resume.pdf) · [English résumé (PDF)](resume/Juncheng_Han_Resume_EN.pdf)
+
+- **Education** — Automation undergraduate at Hohai University's College of Artificial Intelligence and Automation. Enrolled in September 2024 and expect to graduate in June 2028.
+- **Focus** — Robotics.
+- **Experience** — Team lead at Hohai University's Zhize Laboratory and mechanical team captain for the ZZDynamic RoboCon team.
+- **Competitions** — As team lead, I earned national first prize in the Intelligent Elite Algorithm Competition, national second prize in the Embedded Chip and System Design Competition, and national third prize in the Service Outsourcing Competition. I also led teams that earned provincial second prize in the Internet of Things Cup and an Honorable Mention in MCM/ICM.
 
 ## Featured Work / 代表项目
 
@@ -61,6 +62,7 @@
 | Project | Contents | Link |
 | --- | --- | --- |
 | **78Arm / UAV Delta arm** | Delta arm hardware, printed parts, LX bus servos, G-code control, AprilTag/IMU positioning and Jetson vision | [`delta_on_quadrotorUAV`](https://github.com/NHK-DOT/delta_on_quadrotorUAV) |
+| **78Dog / RoboCon wheeled quadruped** | Mechanical CAD, URDF model, and MuJoCo simulations of rolling and jumping | [`78dog`](https://github.com/NHK-DOT/78dog) |
 | **78Car / Smart community robot car** | ROS 1/catkin, AMCL/Dijkstra/DWA navigation, FIFO/Action waypoint scheduling, EKF/TF chassis control, ONNX/OCR/HSV perception and offline Kokoro TTS | [`roscar-second`](https://github.com/NHK-DOT/roscar-second) |
 | **78Matrix / Waveshare PixelMatrixStudio** | ESP32 HUB75 firmware, browser and Windows editors, PMX animations, HTTPS upload and RAM playback | [`Waveshare_PixelMatrixStudio`](https://github.com/NHK-DOT/Waveshare_PixelMatrixStudio) |
 | **Rokid glasses development** | Kotlin/Android controller input tests and Rokid UI notes | [`rokid-deploy-record`](https://github.com/NHK-DOT/rokid-deploy-record) |
