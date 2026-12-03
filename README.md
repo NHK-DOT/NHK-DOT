@@ -41,6 +41,13 @@
 - **CN:** 为无人机设计的轻量 Delta 机械臂，包括结构设计和 3D 打印、LX 总线舵机控制、G-code 运动、手柄控制、AprilTag/IMU 定位以及 Jetson 视觉程序。
 - **EN:** A lightweight Delta arm for a UAV, with custom mechanical parts, LX bus-servo control, G-code motion, gamepad control, AprilTag/IMU positioning, and Jetson vision software.
 
+### 78Dog: RoboCon 四轮腿机器人 / RoboCon Wheeled Quadruped
+
+[`78dog`](https://github.com/NHK-DOT/78dog)
+
+- **CN:** 为 RoboCon 2027 设计的四轮腿机器人。仓库包含整机 CAD、URDF 模型和 MuJoCo 仿真。在 48 V 仿真中，机器人能以 75° 膝角滚动，原地起跳时四轮同时离地 0.244 秒。
+- **EN:** A wheeled quadruped designed for RoboCon 2027. The repository includes the CAD assembly, URDF model, and MuJoCo simulations. In the 48 V simulation, the robot rolls with its knees at 75° and jumps from a standstill with all four wheels airborne for 0.244 seconds.
+
 ### <img src="assets/pixel-matrix-studio.png" width="28" alt="78Matrix icon"> 78Matrix: Waveshare PixelMatrixStudio / 微雪像素矩阵
 
 [`Waveshare_PixelMatrixStudio`](https://github.com/NHK-DOT/Waveshare_PixelMatrixStudio)
@@ -56,10 +63,8 @@
 | **78Arm / UAV Delta arm** | Delta arm hardware, printed parts, LX bus servos, G-code control, AprilTag/IMU positioning and Jetson vision | [`delta_on_quadrotorUAV`](https://github.com/NHK-DOT/delta_on_quadrotorUAV) |
 | **78Car / Smart community robot car** | ROS 1/catkin, AMCL/Dijkstra/DWA navigation, FIFO/Action waypoint scheduling, EKF/TF chassis control, ONNX/OCR/HSV perception and offline Kokoro TTS | [`roscar-second`](https://github.com/NHK-DOT/roscar-second) |
 | **78Matrix / Waveshare PixelMatrixStudio** | ESP32 HUB75 firmware, browser and Windows editors, PMX animations, HTTPS upload and RAM playback | [`Waveshare_PixelMatrixStudio`](https://github.com/NHK-DOT/Waveshare_PixelMatrixStudio) |
-| **Go web server** | Go web server, setup notes and personal website | [`Go-based-web-server-personal-blog`](https://github.com/NHK-DOT/Go-based-web-server-personal-blog), [`hjc78big.top`](https://hjc78big.top) |
 | **Rokid glasses development** | Kotlin/Android controller input tests and Rokid UI notes | [`rokid-deploy-record`](https://github.com/NHK-DOT/rokid-deploy-record) |
 | **Service outsourcing competition** | ROS/Gazebo competition code, setup scripts and technical reports | [`service_outsourcing`](https://github.com/NHK-DOT/service_outsourcing) |
-| **Backlog projects** | PS5 adaptive triggers, mecanum-wheel chassis, robot-dog experiments, UAV tooling, embedded board notes | To be cleaned and split into public repositories |
 
 ## Lab & Team Experience / 实验室与团队经历
 
