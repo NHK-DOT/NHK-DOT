@@ -21,8 +21,8 @@
 
 - [中文简历 PDF](resume/Han_Juncheng_Resume.pdf)
 - **教育：** 河海大学人工智能与自动化学院，自动化本科，2024.09 至预计 2028.06。
-- **方向：** 机器人全栈、嵌入式全栈。
-- **当前经历：** 河海大学智泽实验室领队、RoboMaster 战队机械队员。
+- **方向：** 机器人。
+- **当前经历：** 河海大学智泽实验室领队、RoboCon战队机械队长。
 - **竞赛：** 人工智能精英算法大赛国二、嵌入式竞赛国二、物联网杯省二、MCM/ICM H 奖、服务外包大赛国三，均担任项目队长。
 
 ## Featured Work / 代表项目
@@ -64,7 +64,7 @@
 ## Lab & Team Experience / 实验室与团队经历
 
 - **Hohai University Zhize Lab / 河海大学智泽实验室:** involved in lab organization, hardware resource coordination, project documentation, and day-to-day technical support.
-- **RoboMaster:** participated as a mechanical group member and electrical-control group member, working across mechanical structure, hardware bring-up, and control-related tasks.
+- **RoboCon:** participated as a mechanical group leader and electrical-control group member, working across mechanical structure, hardware bring-up, and control-related tasks.
 - **Lab photo wall:** planned. I will add selected lab and project photos here after the images are cleaned up and uploaded to the profile repository.
 
 ## GitHub Activity / GitHub 动态
