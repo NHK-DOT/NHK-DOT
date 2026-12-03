@@ -72,19 +72,3 @@
 <p align="center">
   <img src="profile-3d-contrib/profile-night-green.svg" alt="3D GitHub contribution profile">
 </p>
-
-## For New Visitors / 给新访问者
-
-If you are interested in robotics, embedded control, machine vision, or real hardware debugging, start from:
-
-- [`delta_on_quadrotorUAV`](https://github.com/NHK-DOT/delta_on_quadrotorUAV): 78Arm, my UAV Delta-arm project.
-- [`roscar-second`](https://github.com/NHK-DOT/roscar-second): 78Car, my ROS navigation car.
-- [`Waveshare_PixelMatrixStudio`](https://github.com/NHK-DOT/Waveshare_PixelMatrixStudio): 78Matrix, my ESP32 HUB75 display project.
-- [`hjc78big.top`](https://hjc78big.top): my personal site and future project notes.
-
-如果你关注机器人、嵌入式控制、机器视觉或实机调试，可以先看：
-
-- [`delta_on_quadrotorUAV`](https://github.com/NHK-DOT/delta_on_quadrotorUAV)：78Arm，无人机 Delta 机械臂。
-- [`roscar-second`](https://github.com/NHK-DOT/roscar-second)：78Car，ROS 导航小车。
-- [`Waveshare_PixelMatrixStudio`](https://github.com/NHK-DOT/Waveshare_PixelMatrixStudio)：78Matrix，ESP32 HUB75 像素矩阵。
-- [`hjc78big.top`](https://hjc78big.top)：个人站点，后续会整理更多项目记录。
