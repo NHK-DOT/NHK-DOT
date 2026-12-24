@@ -4,8 +4,8 @@
 
 # NHK-DOT / XDXD
 
-**Hohai University Automation 2024 | Robotics & Embedded Systems**<br>
-**河海大学 2024 级自动化 | 机器人、嵌入式与机械设计**
+**河海大学 2024 级自动化 | 机器人机械结构设计 · 运动控制 · 嵌入式系统**<br>
+**Hohai University · Automation | Robot Mechanical Design · Motion Control · Embedded Systems**
 
 [![Website](https://img.shields.io/badge/Website-hjc78big.top-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://hjc78big.top)
 [![QQ](https://img.shields.io/badge/QQ-2856463157-12B7F5?style=flat-square&logo=tencentqq&logoColor=white)](mailto:2856463157@qq.com)
@@ -17,23 +17,27 @@
 
 ---
 
-## Resume
+## 简历 / Résumés
 
-[中文简历 PDF](resume/Han_Juncheng_Resume.pdf) · [English résumé (PDF)](resume/Juncheng_Han_Resume_EN.pdf)
+### [机器人机械结构设计实习生 · 简历 PDF](https://github.com/NHK-DOT/NHK-DOT/blob/main/resume/Han_Juncheng_Resume.pdf)
+
+我主导了 78Dog 轮腿机器人的**结构设计**，完成整机出图与机械总装，并开发了开源的 [铨洲 CNC 审图工具](https://github.com/NHK-DOT/solidworks-quanzhou-dfm)。在 78Arm 项目中，我根据仿真结果调整材料和减重孔设计，使改版的关键结构件**合计减重约 30%**。
+
+[机器人运动控制软件实习生 · 简历 PDF](https://github.com/NHK-DOT/NHK-DOT/blob/main/resume/Han_Juncheng_Motion_Control.pdf) · MuJoCo 策略评测、机械臂轨迹规划与视觉闭环控制
 
 - **Education** — Automation undergraduate at Hohai University's College of Artificial Intelligence and Automation. Enrolled in September 2024 and expect to graduate in June 2028.
-- **Focus** — Robotics.
 - **Experience** — Team lead at Hohai University's Zhize Laboratory and mechanical team captain for the ZZDynamic RoboCon team.
 - **Competitions** — As team lead, I earned national first prize in the Intelligent Elite Algorithm Competition, national second prize in the Embedded Chip and System Design Competition, and national third prize in the Service Outsourcing Competition. I also led teams that earned provincial second prize in the Internet of Things Cup and an Honorable Mention in MCM/ICM.
 
 ## Featured Work / 代表项目
 
-### 78Car: 智慧社区视觉导航小车 / Smart Community Robot Car
+### 78Dog · RoboCon 四足轮腿机器人 / Wheeled Quadruped
 
-[`roscar-second`](https://github.com/NHK-DOT/roscar-second)
+[`78dog`](https://github.com/NHK-DOT/78dog)
 
-- **CN:** 基于 ROS 1/catkin 的多任务巡检小车，使用 AMCL、Dijkstra、DWA 和代价地图完成定位与路径规划，通过 FIFO 状态机与 ROS Action 串行调度 35 个航点，并结合 EKF/TF、梯形速度规划、ONNX Runtime、PaddleOCR、HSV 识别和离线 Kokoro TTS 完成底盘控制与到点任务。
-- **EN:** A ROS 1/catkin multi-task inspection robot using AMCL, Dijkstra, DWA, and costmaps for navigation; a FIFO state machine and ROS Action for 35-waypoint scheduling; and EKF/TF, trapezoidal velocity planning, ONNX Runtime, PaddleOCR, HSV perception, and offline Kokoro TTS for chassis control and waypoint tasks.
+- **结构设计**　我在大腿铝管两侧加装碳纤维板以提高抗弯刚度，小腿采用单根 7075 铝管以减小摆动惯量。总装时，我在电机输出端加装间隔盘，消除了螺钉干涉。
+- **仿真验证**　仓库包含 RoboCon 2027 整机 CAD、URDF 模型和 MuJoCo 仿真。在 48 V 仿真中，机器人能以 75° 膝角滚动，原地起跳时四轮同时离地 0.244 秒。
+- **EN**　I reinforced the upper leg with carbon fiber plates and used a single 7075 aluminum tube for the lower leg to limit swing inertia. A spacer at the motor output eliminated screw interference during assembly. In the 48 V MuJoCo simulation, the robot rolls with its knees at 75° and jumps from a standstill with all four wheels airborne for 0.244 seconds.
 
 ### 78Arm: Delta arm for UAV / 无人机挂载 Delta 机械臂
 
@@ -42,12 +46,12 @@
 - **CN:** 为无人机设计的轻量 Delta 机械臂，包括结构设计和 3D 打印、LX 总线舵机控制、G-code 运动、手柄控制、AprilTag/IMU 定位以及 Jetson 视觉程序。
 - **EN:** A lightweight Delta arm for a UAV, with custom mechanical parts, LX bus-servo control, G-code motion, gamepad control, AprilTag/IMU positioning, and Jetson vision software.
 
-### 78Dog: RoboCon 四轮腿机器人 / RoboCon Wheeled Quadruped
+### 78Car: 智慧社区视觉导航小车 / Smart Community Robot Car
 
-[`78dog`](https://github.com/NHK-DOT/78dog)
+[`roscar-second`](https://github.com/NHK-DOT/roscar-second)
 
-- **CN:** 为 RoboCon 2027 设计的四轮腿机器人。仓库包含整机 CAD、URDF 模型和 MuJoCo 仿真。在 48 V 仿真中，机器人能以 75° 膝角滚动，原地起跳时四轮同时离地 0.244 秒。
-- **EN:** A wheeled quadruped designed for RoboCon 2027. The repository includes the CAD assembly, URDF model, and MuJoCo simulations. In the 48 V simulation, the robot rolls with its knees at 75° and jumps from a standstill with all four wheels airborne for 0.244 seconds.
+- **CN:** 基于 ROS 1/catkin 的多任务巡检小车，使用 AMCL、Dijkstra、DWA 和代价地图完成定位与路径规划，通过 FIFO 状态机与 ROS Action 串行调度 35 个航点，并结合 EKF/TF、梯形速度规划、ONNX Runtime、PaddleOCR、HSV 识别和离线 Kokoro TTS 完成底盘控制与到点任务。
+- **EN:** A ROS 1/catkin multi-task inspection robot using AMCL, Dijkstra, DWA, and costmaps for navigation; a FIFO state machine and ROS Action for 35-waypoint scheduling; and EKF/TF, trapezoidal velocity planning, ONNX Runtime, PaddleOCR, HSV perception, and offline Kokoro TTS for chassis control and waypoint tasks.
 
 ### <img src="assets/pixel-matrix-studio.png" width="28" alt="78Matrix icon"> 78Matrix: Waveshare PixelMatrixStudio / 微雪像素矩阵
 
